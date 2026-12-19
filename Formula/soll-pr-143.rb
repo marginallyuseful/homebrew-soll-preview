@@ -1,22 +1,22 @@
 class SollPr143 < Formula
   desc "Soll preview build (PR #143)"
   homepage "https://github.com/marginallyuseful/soll"
-  version "0.0.0-pr.143.11599f9f"
+  version "0.0.0-pr.143.b63c4253"
   license :cannot_represent
 
   on_macos do
-    url "https://github.com/marginallyuseful/homebrew-soll-preview/releases/download/pr-143-11599f9f/soll-pr-143-macos-arm64"
-    sha256 "2e581b73e16669dd572ff45060e34e97a67bbd11762a35fca2ac6fb1f43b216f"
+    url "https://github.com/marginallyuseful/homebrew-soll-preview/releases/download/pr-143-b63c4253/soll-pr-143-macos-arm64"
+    sha256 "e2be7b309768a1e0cccfe93e6a634e08ea7407994a70dda65d045fb0dbcfee31"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/marginallyuseful/homebrew-soll-preview/releases/download/pr-143-11599f9f/soll-pr-143-linux-arm64"
-      sha256 "7ee7c1752ab6942ce41fa1598c5d7f7ee194afd1e533d2ff55af753e1ee962af"
+      url "https://github.com/marginallyuseful/homebrew-soll-preview/releases/download/pr-143-b63c4253/soll-pr-143-linux-arm64"
+      sha256 "2b0a79eb85b6ff0c51cb47842e1c4c6f1673fc152242c59b8110b24b8f783b12"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/marginallyuseful/homebrew-soll-preview/releases/download/pr-143-11599f9f/soll-pr-143-linux-x64"
-      sha256 "25a04ee3656bf4467528452094196ccbd934390ac115f74bc952d0890dbc58eb"
+      url "https://github.com/marginallyuseful/homebrew-soll-preview/releases/download/pr-143-b63c4253/soll-pr-143-linux-x64"
+      sha256 "58e8d8e3decf7486c68aa61713bd99dfa7dc8ebf72cadaab54d615e1778a85fd"
     end
   end
 
