@@ -1,22 +1,22 @@
 class SollPr272 < Formula
   desc "Soll preview build (PR #272)"
   homepage "https://github.com/marginallyuseful/soll"
-  version "0.0.0-pr.272.1b1a4205"
+  version "0.0.0-pr.272.3bd5b93a"
   license :cannot_represent
 
   on_macos do
-    url "https://github.com/marginallyuseful/homebrew-soll-preview/releases/download/pr-272-1b1a4205/soll-pr-272-macos-arm64"
-    sha256 "54f0141ac5bdb41a44864c4503adab74f00f11981c410f0e290a002fa7b3f546"
+    url "https://github.com/marginallyuseful/homebrew-soll-preview/releases/download/pr-272-3bd5b93a/soll-pr-272-macos-arm64"
+    sha256 "35c7b366a76728efbc976627d6825e412a677cdabf1b8ac2746257d4911a4cab"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/marginallyuseful/homebrew-soll-preview/releases/download/pr-272-1b1a4205/soll-pr-272-linux-arm64"
-      sha256 "201b15a3dd53194a1b37f62e99cc87274b41215b326dbc25b0d370a4e57f6c92"
+      url "https://github.com/marginallyuseful/homebrew-soll-preview/releases/download/pr-272-3bd5b93a/soll-pr-272-linux-arm64"
+      sha256 "6be4dfc7d9a7bc919e37178399647745e399985270c58ef4d57e44e869ea2794"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/marginallyuseful/homebrew-soll-preview/releases/download/pr-272-1b1a4205/soll-pr-272-linux-x64"
-      sha256 "598bff6eb21ba4cfe9f25442d40bf34748d2f122ed1edc527461a4127f04b79f"
+      url "https://github.com/marginallyuseful/homebrew-soll-preview/releases/download/pr-272-3bd5b93a/soll-pr-272-linux-x64"
+      sha256 "b432648e81b838c182ebfc5cb22bee1bd2277405f9ff51476d64ffbd46b30b55"
     end
   end
 
